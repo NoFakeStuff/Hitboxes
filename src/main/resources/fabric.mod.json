@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "hitboxmod",
+  "version": "${version}",
+  "name": "Hitbox Mod",
+  "description": "Set custom hitbox sizes on mobs and players via /hitboxes.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.hitboxmod.HitboxMod"] },
+  "mixins": ["hitboxmod.mixins.json"],
+  "depends": { "fabricloader": ">=0.17.3", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
